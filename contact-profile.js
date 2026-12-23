@@ -40,13 +40,14 @@
     field(lines,"X-CC-BRANCH",branch);
     field(lines,"X-EMPLOYEE-CODE",code);
     field(lines,"BDAY",birthday,{date:true});
+    if(Object.hasOwn(data,"hireDate")){const hire=clean(data.hireDate,10);if(!validDate(hire))throw Error("Fecha de ingreso inválida.");field(lines,"X-CC-HIRE-DATE",hire,{date:true});}
     return lines.join("\r\n")+"\r\n";
   }
   const read = vcard => ({
     name:first(vcard,"FN"),email:first(vcard,"EMAIL"),
     position:first(vcard,"TITLE"),company:first(vcard,"ORG"),
     branch:first(vcard,"X-CC-BRANCH")||first(vcard,"X-BRANCH"),
-    code:first(vcard,"X-EMPLOYEE-CODE"),birthday:first(vcard,"BDAY")
+    code:first(vcard,"X-EMPLOYEE-CODE"),birthday:first(vcard,"BDAY"),hireDate:first(vcard,"X-CC-HIRE-DATE")
   });
   globalThis.CCProfile={patch,read,validDate};
 })();

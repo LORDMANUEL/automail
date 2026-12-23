@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Correo Calendario",
-  "version": "0.7.2",
-  "description": "Programa correos y felicitaciones desde Thunderbird, con listas CC/CCO, agenda, plantillas HTML y fotos.",
+  "name": "AutoMail Aurora",
+  "version": "1.0.0",
+  "description": "Comunicaciones internas: cumpleaños, aniversarios laborales, feriados, fotos, XHTML y correo programado.",
   "author": "Correo Calendario · Agradecimientos a Luis Manuel Fajardo",
   "browser_specific_settings": {
     "gecko": {

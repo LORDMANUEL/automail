@@ -7,3 +7,5 @@
 .evidence-image:focus-visible{outline:3px solid #ffb84d;outline-offset:3px}
 .evidence-grid figcaption{font-size:13px;font-weight:700;color:#365d88;padding:14px 9px 7px;display:flex;justify-content:space-between;gap:10px}
 @media(max-width:800px){.evidence-grid{grid-template-columns:1fr}}
+
+.primary{background:linear-gradient(120deg,#174b9a,#087f88)}.hero h1 em,.section h2 em,.download-inner h2 em{color:#087e6f}.tabs button.active{background:linear-gradient(120deg,#174b9a,#087f88)}.eyebrow{color:#087e6f}.feature-ribbon{background:#173b66;color:#f3d278}

@@ -50,8 +50,8 @@ jobs:
             test -s "docs/screens/$screenshot"
             test -s "screens/$screenshot"
           done
-          rsync -a --delete _site/downloads/ docs/downloads/
-          rsync -a --delete _site/downloads/ downloads/
+          rsync -a _site/downloads/ docs/downloads/
+          rsync -a _site/downloads/ downloads/
           cp _site/index.html docs/index.html
           cp _site/index.html index.html
           if [ -f _site/404.html ]; then cp _site/404.html docs/404.html; cp _site/404.html 404.html; fi

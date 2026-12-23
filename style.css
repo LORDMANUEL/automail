@@ -219,3 +219,24 @@ body.menu-collapsed .sidebar .brand img{width:45px;height:45px}
 #nativeBirthdayList .native-actions{grid-column:1/-1;grid-row:2;justify-content:flex-end;align-items:center}
 #nativeBirthdayList .native-actions .tiny-btn{padding:7px 10px;font-size:12px}
 @media(max-width:500px){#nativeBirthdayList{grid-template-columns:1fr}}
+
+/* AutoMail 0.8 · sapphire / mint / gold. Calendar-first and accessible. */
+:root{--blue:#1754aa;--green:#087e6f;--am-mint:#d8f5e9;--am-gold:#e7b650}
+.primary{background:linear-gradient(120deg,#174b9a,#087f88);box-shadow:0 5px 14px #154f9e29}
+.navitem.active{background:linear-gradient(105deg,#275cb2,#087f88);box-shadow:none}
+.am-quick-card{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 16px;padding:16px 19px;background:var(--paper);border:1px solid var(--border);border-left:4px solid #22a78c;border-radius:13px;box-shadow:var(--shadow)}
+.am-quick-card>div{flex:1;min-width:220px}.am-quick-card strong{display:block;font-size:14px}.am-quick-card span{display:block;margin-top:6px;color:var(--muted);font-size:12px}.am-quick-card .am-on{color:#087e6f;font-weight:800}.am-quick-card .am-off{color:#90701b}
+.am-event-row{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid var(--border);border-left:3px solid #3eb899;border-radius:10px;padding:12px;margin:8px 0;background:var(--paper2)}.am-event-row small{display:block;margin-top:5px;color:var(--muted)}
+.mint-dot{background:#37b79a}.birthday-line input{width:19px;height:19px;accent-color:var(--blue)}.birthday-line .tiny-btn{margin-left:auto}.primary:disabled{opacity:.4;cursor:not-allowed;transform:none}
+#bigCalendar .day{min-height:74px;background:var(--paper2)}#bigCalendar .day.selected{background:#1754aa;color:white}#bigCalendar .day.today{border:2px solid #0b8f78}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #0b8f78;outline-offset:3px}
+.am-import{margin-bottom:12px}.am-quick-card .picker-label{min-height:40px;display:inline-flex;align-items:center}#amImportStatus{padding:6px 0 12px}#amEventDialog,#amImportDialog{max-width:620px}
+@media(max-width:700px){.am-quick-card>*{flex:1}.am-quick-card>div{min-width:100%}#bigCalendar .day{min-height:48px}}
+
+@media(max-height:900px){#bigCalendar .day{min-height:53px}.am-quick-card{padding:12px 16px}.section-head{margin-bottom:14px}}
+
+.am-preview-details{padding:12px;background:var(--paper2);border:1px solid var(--border);border-radius:10px;margin:12px 0}.am-preview-details summary{cursor:pointer;font-weight:700}.am-preview-details iframe{margin-top:10px;height:320px}.embed-preview{margin:0 0 20px}.embed-preview .preview-frame{height:450px}
+
+.work-dot{background:#8c66c8}#amAnniversaries{margin-bottom:14px}.am-on{font-weight:800}
+
+.job-row{flex-wrap:wrap}.job-copy{flex:1 1 180px}.job-actions{flex-wrap:wrap;justify-content:flex-end}.job-row .status-pill{flex-shrink:0}.job-list.long{overflow-x:hidden}.job-row .job-copy b{white-space:normal;overflow-wrap:anywhere}.birthday-day-list{min-width:0}

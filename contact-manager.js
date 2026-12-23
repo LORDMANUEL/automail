@@ -8,7 +8,7 @@
   const fields = {
     name: "contactProfileName", email: "contactProfileEmail",
     position: "contactProfilePosition", branch: "contactProfileBranch",
-    company: "contactProfileCompany", birthday: "contactProfileBirthday",
+    company: "contactProfileCompany", birthday: "contactProfileBirthday", hireDate: "contactProfileHireDate",
     code: "contactPhotoCode"
   };
   const status = message => $("contactProfileStatus").textContent = message;

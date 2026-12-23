@@ -1,3 +1,11 @@
+# 1.0.0 Aurora — 23/12/2026
+
+- Calendario principal con cumpleaños, aniversarios y feriados.
+- CSV Excel con fecha de ingreso y fotos por código; kit autocontenido.
+- Plantillas institucionales y vista previa XHTML segura.
+- Alcance explícito de automatizaciones, registro anual y cancelación, límites de carga.
+- Pruebas simuladas 1,000 registros y laboratorio HW. Consulta QA_100.md.
+
 ## 0.7.1 — 2026-10-26
 - Conservación de preferencias y trabajos durante actualización.
 - Estados de envío incierto auditables, sin reintento automático; guardar CC/CCO.
