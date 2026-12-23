@@ -5,7 +5,7 @@
         {
           "version": "1.0.0",
           "update_link": "https://lordmanuel.github.io/automail/downloads/correo-calendario-1.0.0.xpi",
-          "update_hash": "sha256:223b7979f47df0274a83d7eaf6b581c5d4ca584ee24ee55d27d4691bdb5e9642",
+          "update_hash": "sha256:527c4c38a4ec8b60fa257aee8be52654d95cff701d6079a4d777e909877f0e46",
           "applications": {
             "gecko": {
               "strict_min_version": "153.0"
