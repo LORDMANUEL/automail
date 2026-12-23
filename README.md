@@ -35,7 +35,7 @@ AutoMail convierte Thunderbird en un asistente para RR. HH. y comunicación inte
 5. Prepara una libreta local de empresa, importa el CSV, revisa fotos y configura remitente.
 6. Prueba la vista previa y envía a tu cuenta de prueba antes de activar reglas reales.
 
-**SHA-256 1.0.0:** `223b7979f47df0274a83d7eaf6b581c5d4ca584ee24ee55d27d4691bdb5e9642`
+**SHA-256 1.0.0:** `527c4c38a4ec8b60fa257aee8be52654d95cff701d6079a4d777e909877f0e46`
 
 La versión anterior [0.7.2](https://github.com/LORDMANUEL/automail/releases/tag/v0.7.2) sigue disponible. La instalación de 1.0.0 preserva el ID del complemento y datos locales. Los cumpleaños automáticos de versiones anteriores necesitan seleccionar el alcance explícito de la libreta.
 
@@ -78,6 +78,6 @@ Las primeras dos pantallas corresponden al candidato de interfaz anterior a 1.0.
 - [App Flow](docs/APP_FLOW.md) · [PRD](docs/PRD.md) · [TRD](docs/TRD.md) · [Privacidad](docs/PRIVACY.md)
 - [Historial](docs/CHANGELOG.md) · [Manual 1.0](docs/MANUAL_AUTOMAIL_100.md)
 
-Compila con Python 3.12+ y ejecuta pruebas Node.js 22+: `python tools/package_release.py` → `python tools/qa_v070.py`. La construcción normaliza el final de línea para reproducibilidad. La web Next.js se construye con `npm ci --prefix web` y `npm run build --prefix web`. GitHub Releases conserva los binarios versionados; no requiere subir GitHub Actions artifacts para compilar el XPI.
+Compila con Python 3.12+ y ejecuta pruebas Node.js 22+: `python tools/package_release.py` → `python tools/qa_v070.py`. La construcción normaliza los finales de línea; la compresión ZIP puede variar entre plataformas. La web Next.js se construye con `npm ci --prefix web` y `npm run build --prefix web`. GitHub Releases conserva los binarios versionados; no requiere subir GitHub Actions artifacts para compilar el XPI.
 
 **Autor y derechos:** Luis Manuel Fajardo Rivera. Proyecto independiente de Mozilla/Thunderbird. El repositorio no concede una licencia de código abierto por omisión; las marcas y recursos de terceros siguen sujetos a sus propios derechos.

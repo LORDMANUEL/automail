@@ -1,1 +1,1 @@
-223b7979f47df0274a83d7eaf6b581c5d4ca584ee24ee55d27d4691bdb5e9642  correo-calendario-1.0.0.xpi
+527c4c38a4ec8b60fa257aee8be52654d95cff701d6079a4d777e909877f0e46  correo-calendario-1.0.0.xpi
