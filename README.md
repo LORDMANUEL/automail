@@ -13,7 +13,9 @@
 
 **Página oficial:** https://lordmanuel.github.io/automail/
 
-**Archivo XPI directo, V0.7.2:** https://lordmanuel.github.io/automail/downloads/correo-calendario-0.7.2.xpi\n\n**Versión anterior V0.7.1:** https://github.com/LORDMANUEL/automail/releases/tag/v0.7.1
+**Archivo XPI directo, V0.7.2:** https://lordmanuel.github.io/automail/downloads/correo-calendario-0.7.2.xpi
+
+**Versión anterior V0.7.1:** https://github.com/LORDMANUEL/automail/releases/tag/v0.7.1
 
 **Releases de GitHub:** https://github.com/LORDMANUEL/automail/releases
 
@@ -28,6 +30,18 @@
 **SHA-256 del XPI V0.7.2:** `e329d382cbe19702a375ffcdad2413773933d12562d81b340369b5892a12976c`
 
 > La V0.7.0 establece el canal definitivo `/automail/`. Quienes usaban V0.6.x deben instalar manualmente V0.7.x una vez, porque aquellas versiones apuntaban a otro canal. La **actualización automática futura requiere prueba real V0.7.1 → V0.7.2** y que la configuración de Thunderbird permita actualizaciones automáticas.
+
+## ✅ Verificación independiente · 23/12/2026
+
+| Evidencia | Resultado |
+|---|---|
+| XPI oficial y compilación independiente | Idénticos, 301 316 bytes |
+| Integridad del canal de actualización | SHA-256 y URL verificados |
+| Prueba simulada de cola | 100 trabajos, 99 aceptaciones simuladas, 1 caso ambiguo para revisión |
+| Duplicados | 0 en la batería simulada |
+| Thunderbird real en laptop HW | Pendiente de instalar y probar en perfil aislado |
+
+[Expediente de versión y límites](docs/ESTADO_RELEASE.md). Para las pruebas de envío se utiliza exclusivamente un SMTP local que no retransmite a Internet y contactos sintéticos; no se prueban envíos con cuentas reales. Los resultados simulados no demuestran entrega a destinatarios. Las capturas reales del cliente se agregan después de esta prueba.
 
 ## 🌱 Origen y necesidad
 
